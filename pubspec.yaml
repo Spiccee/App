@@ -1,0 +1,14 @@
+name: xeno_verse
+description: A Bluetooth-based sound controller app
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bluetooth_serial: ^0.2.2
+
+flutter:
+  uses-material-design: true
